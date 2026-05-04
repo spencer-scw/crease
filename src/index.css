@@ -1,0 +1,31 @@
+:root {
+  color-scheme: dark light;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  background: #0f0f10;
+  color: #f5f5f4;
+  overscroll-behavior: none;
+  touch-action: manipulation;
+}
+
+@media (prefers-color-scheme: light) {
+  body {
+    background: #fafaf9;
+    color: #1c1917;
+  }
+}

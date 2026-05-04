@@ -24,9 +24,11 @@ this one won't, because the design is largely settled before code starts.
 - **Author-as-user is a first-class concern.** The app's success depends on
   whether *adding the second model* feels good, not just whether folding the
   first one feels good. Authoring ergonomics matter from day one.
-- **Resist platform creep.** No accounts, no sharing, no community features,
-  no app stores. PWA only. Build the thing for the love of the thing; if it
-  grows beyond personal use, that's bonus.
+- **Resist platform creep.** No accounts, no sharing, no community features.
+  PWA is the primary build target; if the project earns wider use, a Capacitor
+  wrapper adds iOS and Android app-store distribution without rewriting.
+  Build the thing for the love of the thing; if it grows beyond personal use,
+  that's bonus.
 
 ## Architecture decisions (settled)
 
@@ -213,6 +215,9 @@ not a contract.)
 - No router needed initially (single-view app)
 - `useState`/`useReducer` for state, no external state management
 - Service worker caches all SVGs for offline folding
+- **Capacitor** is the named escape hatch for app-store distribution if PWA
+  install ergonomics on a target platform ever stop being workable — wraps
+  the same Vite build as iOS/Android apps without a source rewrite
 
 ## Roadmap to MVP
 
@@ -291,7 +296,7 @@ Listed explicitly so they don't creep in:
 - Accounts, sharing, community features
 - Localization beyond English
 - Detail callouts / inset magnified views (split into separate steps if needed)
-- App store distribution (PWA only)
+- App store distribution (deferred — Capacitor later if/when wider use earns it)
 
 ## Open process notes
 
