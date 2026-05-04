@@ -1,4 +1,4 @@
-# Origami Folding App — Project Plan
+# CREASE — Project Plan
 
 ## What this is
 
